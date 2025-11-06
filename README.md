@@ -1,4 +1,5 @@
 <img width="951" height="1013" alt="Screenshot 2025-11-06 183926" src="https://github.com/user-attachments/assets/955ace28-bbbc-4c9e-ae22-93354f3e7cca" />#Image Search MERN Application
+<img width="933" height="1016" alt="Screenshot 2025-11-06 184003" src="https://github.com/user-attachments/assets/c67ab312-755a-402e-abcd-ac949aeda677" />
 
 A full-stack **MERN** (MongoDB, Express, React, Node.js) project that allows users to log in via **Google**, **GitHub**, or **Facebook**,
 search images using the **Unsplash API**, and view their personal search history and top trending search terms.
